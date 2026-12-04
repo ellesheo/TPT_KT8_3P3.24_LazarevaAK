@@ -20,4 +20,4 @@ xUnit
 NUnit
 ![NUnit](img/nunit.png)
 
-[Анализ](analiz.md) · [Ответы](otvety.md)
+[Анализ](analiz.md) и [Ответы](otvety.md)
