@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PetstoreTests.NUnit/PetstoreTests.NUnit.csproj" />
+  <Project Path="PetstoreTests.XUnit/PetstoreTests.XUnit.csproj" />
+</Solution>
