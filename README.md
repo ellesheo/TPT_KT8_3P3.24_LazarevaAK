@@ -1,4 +1,4 @@
-# КТ8, Лазарева А.К., 3П3.24
+КТ8, Лазарева А.К., 3П3.24
 
 Тесты API Petstore (https://petstore.swagger.io/v2) на xUnit и NUnit.
 
