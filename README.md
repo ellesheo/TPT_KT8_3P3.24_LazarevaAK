@@ -1,7 +1,5 @@
 # КТ8, Лазарева А.К., 3П3.24
 
-Репозиторий: https://github.com/ellesheo/TPT_KT8_3P3.24_LazarevaAK
-
 Тесты API Petstore (https://petstore.swagger.io/v2) на xUnit и NUnit.
 
 - `PetstoreTests.XUnit`
